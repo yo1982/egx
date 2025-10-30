@@ -1,0 +1,5 @@
+{
+  "name": "Copy of EGX Real-Time Stock Tracker",
+  "description": "An interactive web application to display Egyptian stock prices in real-time. It features a dynamic price list, color-coded price changes, search and sort functionality, and a dark/light theme.",
+  "requestFramePermissions": []
+}
